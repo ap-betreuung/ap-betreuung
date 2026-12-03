@@ -291,7 +291,7 @@ body:has(.legal-page) { background: var(--white); }
 }
 
 @media (max-width: 560px) {
-  h1 { font-size: clamp(2.8rem, 13vw, 4rem); }
+  h1 { font-size: clamp(1.87rem, 8.67vw, 2.67rem); }
   .intro__role { font-size: 1.4rem; }
   .intro__visuals { grid-template-columns: 1fr; gap: 36px; }
   .portrait { width: min(100%, 360px); justify-self: start; aspect-ratio: 4 / 5; }
