@@ -51,7 +51,7 @@ h1, h2, p { margin-top: 0; }
 .intro__text { display: grid; align-content: start; }
 h1 {
   margin: 0 0 12px;
-  font-size: clamp(3.35rem, 5.8vw, 5.25rem);
+  font-size: clamp(2.23rem, 3.87vw, 3.5rem);
   line-height: 1.02;
   letter-spacing: -0.035em;
   font-weight: 500;
